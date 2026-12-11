@@ -1748,6 +1748,160 @@ html[dir="ltr"] .archive-independence-card::before {
 }
 
 /* ==========================================================================
+   Corporate Website & Business Email Solutions
+   ========================================================================== */
+
+.web-email-section {
+  position: relative;
+  z-index: 2;
+  padding: 105px 0;
+  background: radial-gradient(circle at 85% 30%, rgba(0, 210, 255, 0.06) 0%, transparent 48%),
+              radial-gradient(circle at 15% 75%, rgba(255, 138, 0, 0.05) 0%, transparent 45%),
+              var(--bg-primary);
+  border-top: 1px solid var(--border-subtle);
+  overflow: hidden;
+}
+
+.web-email-layout {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.web-email-headline {
+  font-size: clamp(1.85rem, 3vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.3;
+  margin-bottom: 12px;
+  color: var(--text-white);
+  letter-spacing: -0.02em;
+}
+
+.web-email-subtitle {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--accent-cyan);
+  margin-bottom: 18px;
+  line-height: 1.5;
+}
+
+.web-email-desc-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.web-email-desc {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.75;
+}
+
+.web-email-features-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.web-email-feature-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: var(--bg-card);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-md);
+  padding: 18px 16px;
+  transition: all var(--transition-normal);
+}
+
+.web-email-feature-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(0, 210, 255, 0.4);
+  background: var(--bg-card-hover);
+  box-shadow: var(--shadow-md);
+}
+
+.web-email-feature-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  background: rgba(0, 210, 255, 0.1);
+  border: 1px solid rgba(0, 210, 255, 0.25);
+  color: var(--accent-cyan);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.web-email-feature-icon.icon-orange {
+  background: rgba(255, 138, 0, 0.12);
+  border-color: rgba(255, 138, 0, 0.3);
+  color: var(--accent-orange);
+}
+
+.web-email-feature-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-white);
+  margin-bottom: 5px;
+}
+
+.web-email-feature-desc {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+.web-email-inline-highlight {
+  color: #ffaa33;
+  font-weight: 600;
+  unicode-bidi: isolate;
+}
+
+.web-email-visual {
+  position: relative;
+}
+
+.web-email-callout {
+  margin-top: 48px;
+  padding: 24px 30px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, rgba(0, 210, 255, 0.1) 0%, rgba(255, 138, 0, 0.08) 100%);
+  border: 1px solid rgba(0, 210, 255, 0.32);
+  box-shadow: var(--shadow-md), 0 0 28px rgba(0, 210, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  text-align: center;
+}
+
+.web-email-callout-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-full);
+  background: rgba(255, 138, 0, 0.16);
+  border: 1px solid rgba(255, 138, 0, 0.35);
+  color: var(--accent-orange);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.web-email-callout-text {
+  font-size: clamp(1.05rem, 1.8vw, 1.3rem);
+  font-weight: 700;
+  color: var(--text-white);
+  line-height: 1.6;
+}
+
+/* ==========================================================================
    Target Industries / Sectors We Serve
    ========================================================================== */
 
@@ -1818,9 +1972,10 @@ html[dir="ltr"] .archive-independence-card::before {
 
 .marquee-track {
   display: flex;
-  gap: 32px;
   width: max-content;
-  animation: scrollMarquee 32s linear infinite;
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+  animation: scrollMarquee 28s linear infinite;
 }
 
 .marquee-track:hover {
@@ -1830,6 +1985,7 @@ html[dir="ltr"] .archive-independence-card::before {
 .client-logo-card {
   width: 260px;
   height: 130px;
+  margin-right: 32px;
   background: var(--bg-card);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
@@ -1840,7 +1996,7 @@ html[dir="ltr"] .archive-independence-card::before {
   flex-shrink: 0;
   overflow: hidden;
   position: relative;
-  transition: all var(--transition-fast);
+  transition: transform var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-fast);
 }
 
 .client-logo-card img {
@@ -1866,8 +2022,8 @@ html[dir="ltr"] .archive-independence-card::before {
 }
 
 @keyframes scrollMarquee {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
 }
 
 /* Ensure the marquee always loops continuously in both English and Arabic */
@@ -2347,6 +2503,7 @@ html[dir="ltr"] .archive-independence-card::before {
 
   .about-grid-layout,
   .infra-layout,
+  .web-email-layout,
   .archive-layout,
   .cloud-layout {
     grid-template-columns: 1fr;
@@ -2400,8 +2557,15 @@ html[dir="ltr"] .archive-independence-card::before {
   }
 
   .about-highlights-grid,
-  .infra-grid-cards {
+  .infra-grid-cards,
+  .web-email-features-grid {
     grid-template-columns: 1fr;
+  }
+
+  .web-email-callout {
+    flex-direction: column;
+    padding: 20px 18px;
+    margin-top: 34px;
   }
 
   .industries-bar {

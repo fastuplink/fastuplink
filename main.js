@@ -17,7 +17,8 @@
       navServices: 'Services',
       navArchive: 'Archive System',
       navInfra: 'Infrastructure',
-      navCloud: 'Private Cloud',
+      navWebDesign: 'Web Design',
+      navWebEmail: 'Web & Email',
       navClients: 'Partners',
       navContactBtn: 'Quick Contact',
 
@@ -202,6 +203,22 @@
       infra4Title: 'Business IT Redundancy',
       infra4Desc: 'Clean cable management, labeled patch panels, online UPS power protection, and automated multi-destination backups.',
 
+      // Corporate Website & Business Email
+      webEmailTag: 'Web Design & Corporate Email',
+      webEmailTitle: 'Own Your Company Website & Corporate Email at the Lowest Cost',
+      webEmailSubtitle: 'A professional online presence.. and a digital identity worthy of your business.',
+      webEmailDesc1: 'We help you build and manage your company’s digital presence by designing professional corporate websites that showcase your services and activities and give your clients an easy way to learn about your company and reach you.',
+      webEmailDesc2: 'We also set up and manage corporate email using your own company domain name, making communication with clients and partners far more professional instead of relying on free personal email accounts.',
+      webEmailF1Title: 'Professional Websites',
+      webEmailF1Desc: 'An informative corporate website that presents your company, services, and products in an organized, attractive way.',
+      webEmailF2Title: 'Corporate Email Under Your Domain',
+      webEmailF2Desc: 'Official emails like <span class="web-email-inline-highlight" dir="ltr">info@yourcompany.com</span> to boost client trust and reflect your corporate identity.',
+      webEmailF3Title: 'Management & Technical Support',
+      webEmailF3Desc: 'Ongoing website and email management, handling technical issues and keeping everything updated.',
+      webEmailF4Title: 'Cost-Effective Pricing',
+      webEmailF4Desc: 'Solutions tailored for small and medium businesses without requiring massive budgets.',
+      webEmailCallout: '"You don’t have to be a large enterprise to have a professional website and a corporate email under your company’s name."',
+
       // Industries
       industriesTag: 'Sectors We Serve',
       industriesTitle: 'Specialized for Commercial Environments',
@@ -213,7 +230,7 @@
       ind5: 'Logistics & Commercial',
 
       // Clients
-      clientsTag: 'Trusted Track Record',
+      clientsTag: 'Our Key Clients',
       clientsTitle: 'Valued Success Partners',
       clientsDesc: 'Proudly serving leading commercial enterprises, hotels, and industry leaders with dedicated IT support.',
 
@@ -257,7 +274,8 @@
       navServices: 'خدماتنا',
       navArchive: 'سيستم الأرشيف',
       navInfra: 'البنية التحتية',
-      navCloud: 'السحابة الخاصة',
+      navWebDesign: 'تصميم المواقع',
+      navWebEmail: 'تصميم المواقع والبريد المؤسسي',
       navClients: 'شركاؤنا',
       navContactBtn: 'تواصل سريع',
 
@@ -442,6 +460,22 @@
       infra4Title: 'تنظيم الكبائن واعتمادية الطاقة',
       infra4Desc: 'تنظيم واحترافية كابلات التوصيل والـ Patch Panels، وحدات بطاريات الطوارئ (UPS)، وأنظمة النسخ الاحتياطي التلقائي.',
 
+      // Corporate Website & Business Email
+      webEmailTag: 'تصميم المواقع والبريد المؤسسي',
+      webEmailTitle: 'امتلك موقع شركتك وبريدك المؤسسي بأقل التكاليف',
+      webEmailSubtitle: 'حضور احترافي على الإنترنت.. وهوية رقمية تليق بشركتك.',
+      webEmailDesc1: 'نساعدك على بناء وإدارة حضور شركتك الرقمي من خلال تصميم مواقع إلكترونية تعريفية احترافية تعرض خدماتك وأنشطتك وتمنح عملاءك وسيلة سهلة للتعرف على شركتك والتواصل معك.',
+      webEmailDesc2: 'كما نوفر لك إنشاء وإدارة البريد الإلكتروني المؤسسي باستخدام اسم نطاق شركتك (Domain)، ليصبح التواصل مع عملائك وشركائك أكثر احترافية، بدلًا من استخدام حسابات البريد الشخصية المجانية.',
+      webEmailF1Title: 'مواقع إلكترونية احترافية',
+      webEmailF1Desc: 'موقع تعريفي يعرض شركتك وخدماتك ومنتجاتك بصورة منظمة وجذابة.',
+      webEmailF2Title: 'بريد إلكتروني باسم شركتك',
+      webEmailF2Desc: 'إيميلات رسمية مثل <span class="web-email-inline-highlight" dir="ltr">info@yourcompany.com</span> لتعزيز ثقة العملاء وإظهار الهوية المؤسسية.',
+      webEmailF3Title: 'إدارة ودعم فني',
+      webEmailF3Desc: 'إدارة المواقع والبريد الإلكتروني ومتابعة المشكلات الفنية والتحديثات.',
+      webEmailF4Title: 'تكلفة اقتصادية',
+      webEmailF4Desc: 'حلول تناسب الشركات الصغيرة والمتوسطة دون الحاجة إلى ميزانيات ضخمة.',
+      webEmailCallout: '"مش لازم تكون شركة كبيرة عشان يكون ليك موقع احترافي وبريد إلكتروني باسم شركتك."',
+
       // Industries
       industriesTag: 'القطاعات المستفيدة',
       industriesTitle: 'حلول مخصصة لمختلف بيئات الأعمال',
@@ -453,7 +487,7 @@
       ind5: 'المستودعات والمراكز التجارية',
 
       // Clients
-      clientsTag: 'شركاء المسيرة',
+      clientsTag: 'أهم عملائنا',
       clientsTitle: 'شركاء النجاح',
       clientsDesc: 'نفخر بتقديم خدمات الدعم الفني وتأسيس البنية التحتية لكبرى الشركات والمنشآت المرموقة.',
 
